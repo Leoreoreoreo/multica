@@ -360,7 +360,7 @@ func (c *APIClient) DownloadFile(ctx context.Context, downloadURL string) ([]byt
 		return nil, fmt.Errorf("download returned %d: %s", resp.StatusCode, strings.TrimSpace(string(body)))
 	}
 
-	const maxDownloadSize = 100 << 20 // 100 MB
+	const maxDownloadSize = 512 << 20 // 512 MB
 	return io.ReadAll(io.LimitReader(resp.Body, maxDownloadSize))
 }
 

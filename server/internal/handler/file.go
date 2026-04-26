@@ -27,7 +27,7 @@ var extContentTypes = map[string]string{
 	".wasm": "application/wasm",
 }
 
-const maxUploadSize = 100 << 20 // 100 MB
+const maxUploadSize = 512 << 20 // 512 MB
 
 // ---------------------------------------------------------------------------
 // Response types
